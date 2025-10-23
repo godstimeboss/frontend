@@ -1,0 +1,11 @@
+body {
+    margin: 0;
+     background-image: url(./image.JPG);
+}
+section {
+   
+    background-color: rgb(red, green, blue);
+    border: 10px solid purple;
+    margin: 100px;
+    padding: 20px;
+}
